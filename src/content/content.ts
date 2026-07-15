@@ -49,7 +49,7 @@ export interface PageHero {
  * ========================================================================== */
 
 export const site = {
-  name: "Northwest Student Exchange",
+  name: "NorthWest Student Exchange",
   shortName: "NWSE",
   logos: {
     /** Primary logo — light backgrounds (header). */
@@ -64,10 +64,15 @@ export const site = {
     { label: "Mentor a Student", href: "/mentor-a-student" },
   ] satisfies Cta[],
   contact: {
-    email: "info@nwse.org",
-    /** Shown in the footer under the logo. */
-    line1: "Northwest Student Exchange",
-    line2: "Seattle, Washington",
+    name: "NorthWest Student Exchange",
+    email: "nwse@nwse.com",
+    phone: "+1 (206) 527 0917",
+    fax: "+1 (800) 717 9117",
+    address: {
+      line1: "3302 Fuhrman Ave E, Suite 201",
+      line2: "Seattle, WA 98102",
+      country: "USA",
+    },
   },
   footer: {
     exploreHeading: "Explore",
@@ -259,7 +264,7 @@ export const studentsPage = {
   apply: {
     heading: "Ready to find out?",
     text: "Write to us. Tell us who you are and why a comfortable year isn't enough.",
-    cta: { label: "Begin the conversation", href: "mailto:info@nwse.org" },
+    cta: { label: "Begin the conversation", href: "mailto:nwse@nwse.com" },
   },
 };
 
@@ -319,6 +324,6 @@ export const hostsPage = {
   invite: {
     heading: "There's a student writing their application right now.",
     text: "Somewhere in Europe, a sixteen-year-old is asking for exactly the kind of home you already have.",
-    cta: { label: "Start the conversation", href: "mailto:info@nwse.org" },
+    cta: { label: "Start the conversation", href: "mailto:nwse@nwse.com" },
   },
 };

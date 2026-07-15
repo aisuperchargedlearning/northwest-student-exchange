@@ -47,8 +47,19 @@ export default function Footer(): JSX.Element {
                     {site.contact.email}
                   </a>
                 </li>
-                <li>{site.contact.line1}</li>
-                <li>{site.contact.line2}</li>
+                <li>
+                  <a
+                    href={`tel:${site.contact.phone.replace(/[^+\d]/g, "")}`}
+                    className="transition-colors hover:text-bone"
+                  >
+                    Phone: {site.contact.phone}
+                  </a>
+                </li>
+                <li>Fax: {site.contact.fax}</li>
+                <li>{site.contact.name}</li>
+                <li>{site.contact.address.line1}</li>
+                <li>{site.contact.address.line2}</li>
+                <li>{site.contact.address.country}</li>
               </ul>
             </div>
           </div>
